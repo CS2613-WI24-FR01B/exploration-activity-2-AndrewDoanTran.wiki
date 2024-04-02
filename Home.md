@@ -4,7 +4,7 @@
 
 The library I select for this program Graphic User Interface in Racket.
 
-**# 2. What is the package/library?**
+#  2. What is the package/library?
 
 ## > The purpose does it serve:
 
@@ -16,21 +16,21 @@ To utilize this library, there is no requirement to install additional software 
 
 ## >Important part(some useful feature in this library)
 
-## *Creating Windows: The fundamental components of GUI programs, including frames (top-level windows), modal dialogues, menus, buttons, check boxes, text fields, and radio buttons, are all provided as classes within the windowing toolbox.
+*Creating Windows: The fundamental components of GUI programs, including frames (top-level windows), modal dialogues, menus, buttons, check boxes, text fields, and radio buttons, are all provided as classes within the windowing toolbox.
 
-## *Creating message: A static bitmap or line of text serves as a message control, where the bitmap or text aligns with the message's label. Additionally, message controls offer various features such as label customization, styles, fonts, and colors. For instance, users can opt for styles like italic, bold, or underline to enhance the appearance of the message.
+*Creating message: A static bitmap or line of text serves as a message control, where the bitmap or text aligns with the message's label. Additionally, message controls offer various features such as label customization, styles, fonts, and colors. For instance, users can opt for styles like italic, bold, or underline to enhance the appearance of the message.
 
 
-## *Creating text fields (text-field%): An editable text field with an optional label displayed in front of it is referred to as a text-field% object. There are two types of text fields:
+*Creating text fields (text-field%): An editable text field with an optional label displayed in front of it is referred to as a text-field% object. There are two types of text fields:
 
 Single-line text field: Only one line of text is visible. When the user presses the Return or Enter key while the text field is focused, a unique control event is generated. Notably, the text field's frame or dialogue does not handle this event directly (refer to on-traverse-char in top-level-window<%>).
 Multi-line text field: Several lines of text are visible, and pressing Enter does not trigger any special behavior.
 Furthermore, text fields in the Racket GUI offer features for customizing labels, styles, fonts, and colors, similar to the message feature.
 
 
-## *Creating button: The callback mechanism of a button is activated each time a user clicks the button. When creating each button, an initialization argument containing a callback procedure is supplied. This procedure defines the action to be performed when the button is clicked, allowing for dynamic and interactive behavior in GUI applications.
+*Creating button: The callback mechanism of a button is activated each time a user clicks the button. When creating each button, an initialization argument containing a callback procedure is supplied. This procedure defines the action to be performed when the button is clicked, allowing for dynamic and interactive behavior in GUI applications.
 
-## *Editor function: Functions such as copy-clipboard, copy-append-clipboard, cut-clipboard, and undo are utilized to construct a text editor widget, facilitating users in viewing and editing text. This widget is frequently employed in graphical user interfaces to grant users the capability to input and modify textual information with ease.
+*Editor function: Functions such as copy-clipboard, copy-append-clipboard, cut-clipboard, and undo are utilized to construct a text editor widget, facilitating users in viewing and editing text. This widget is frequently employed in graphical user interfaces to grant users the capability to input and modify textual information with ease.
 
 
 # **3. What are the functionalities of the package/library?**
@@ -43,14 +43,14 @@ _[width 350] ; set the width of window in R_
 _[height 300] ; set the height of window in R_
 _))_
 
-These line of code is create a frame with the label "Employee salary calculator", and the frame has the length of width and height followed by these size 350, 300.
+> These line of code is create a frame with the label "Employee salary calculator", and the frame has the length of width and height followed by these size 350, 300.
 
 **_Sample code:_**
 
 _(define welcome (new message% [parent frame]_
 _[label "Welcome to program!"]))_
 
-These line of code is create a message in the gui racket
+> These line of code is create a message in the gui racket
 
 **_Sample code:_**
 
@@ -62,7 +62,7 @@ _[style '(single)]_
 _[font normal-control-font]_
 _[enabled #t]))_
 
-These line of code is creating a text-field. The code has style '(single), and the font is normal-control-font. THe user can input the value that they want to input to the program to do the function.
+> These line of code is creating a text-field. The code has style '(single), and the font is normal-control-font. THe user can input the value that they want to input to the program to do the function.
 
 **_Sample code:_**
 
@@ -78,7 +78,7 @@ _[late-times (string->number (send text-field-late-times get-value))])_
 _(send output-label set-label (format "~a, ID: ~a has $~a for this month." name ID (number->string (salary-cal hours position late-times)))))_
 _)]))_
 
-These line of code is creating a button. The code has callback, create a lambda function that get input from user as type text, then convert the text to integer, number or string ... Then use that values as parameter to call the function to calculate the result. After calculate the result, the result will be displayed on the message by format followed these order name, id, salary.
+> These line of code is creating a button. The code has callback, create a lambda function that get input from user as type text, then convert the text to integer, number or string ... Then use that values as parameter to call the function to calculate the result. After calculate the result, the result will be displayed on the message by format followed these order name, id, salary.
 
 **_Sample code:_**
 
@@ -109,7 +109,7 @@ _[(< salary 0) (set! salary 0)])_
 
 _salary) ; Return the calculated salary_
 
-These line of code is the main function of this program, because this function is supporting the user to calculate the salary of employees. In this function, the function take parameters from input to calculate, how many times the employee was late, total hours that they worked for the past two week. Then calculate the final result.
+> These line of code is the main function of this program, because this function is supporting the user to calculate the salary of employees. In this function, the function take parameters from input to calculate, how many times the employee was late, total hours that they worked for the past two week. Then calculate the final result.
 
 **_Sample code:_**
 
@@ -125,7 +125,7 @@ _(send text-field-late-times set-value "")_
 _(send output-label set-label "\t\tThe result will be printed here")_
 _)]))_
 
-This is a function that clear all text-field and reset everything back to begin after the users input some information of previous employee. After, clicking on the button, the program will set everything back to beginning.
+> This is a function that clear all text-field and reset everything back to begin after the users input some information of previous employee. After, clicking on the button, the program will set everything back to beginning.
 
 # 4. When was it created?
 
