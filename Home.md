@@ -151,7 +151,11 @@ I think I will continue to discover and make more feature for this library
 **# Reference**
 
 [1] https://docs.racket-lang.org/gui/windowing-overview.html#%28part._.Creating_.Windows%29
+
 [2] https://docs.racket-lang.org/gui/message_.html
+
 [3] https://docs.racket-lang.org/gui/text-field_.html
+
 [4] https://docs.racket-lang.org/gui/button_.html
+
 [5] https://docs.racket-lang.org/gui/Editor_Functions.html
